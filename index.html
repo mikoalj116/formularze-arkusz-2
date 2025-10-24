@@ -1,0 +1,120 @@
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Kontakt</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f1f1f1;
+            margin: 0;
+            padding: 0;
+            
+        }
+
+        .container {
+            width: 600px;
+            margin: 30px auto;
+            background-color: white;
+            padding: 20px;
+            border: 1px solid #ccc;
+            
+        }
+
+        h3 {
+            color: blue;
+        }
+
+        label {
+            display: inline-block;
+            width: 100px;
+            margin-top: 10px;
+        }
+
+        input[type="text"], input[type="email"], textarea {
+            width: 300px;
+            padding: 5px;
+            margin-top: 10px;
+        }
+
+        textarea {
+            height: 100px;
+        }
+
+        .checkbox {
+            margin-left: 15px;
+            margin-top: 20px;
+            text-align: left;
+        }
+
+        .buttons {
+            margin-left: 20px;
+            margin-top: 10px;
+        }
+
+        .output {
+            margin-top: 30px;
+            border-top: 1px solid burlywood;
+            padding-top: 15px;
+        }
+
+        .footer {
+            background-color: lightblue;
+            padding: 10px;
+            margin-top: 20px;
+            display: flex;
+            justify-content: space-between;
+            font-size: 12px;
+        }
+
+        .footer .author {
+            font-weight: bold;
+        }
+
+        a {
+            text-decoration: none;
+            color: blue;
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h3>KONTAKT</h3>
+    <form>
+        <label for="imie">IMIE</label>
+        <input type="text" id="imie" name="imie" value="Anna"><br>
+
+        <label for="nazwisko">NAZWISKO</label>
+        <input type="text" id="nazwisko" name="nazwisko" value="Nowak"><br>
+
+        <label for="email">E-MAIL</label>
+        <input type="email" id="email" name="email" value="anna@poczta.pl"><br>
+
+        <label for="zgloszenie">ZGLOSZENIE</label><br>
+        <textarea id="zgloszenie" name="zgloszenie">Kiedy mogę odebrac naprawiony sprzet?</textarea><br>
+
+        <div class="checkbox">
+            <label for="regulamin">Zapoznałem/am się z regulaminem</label>
+            <input type="checkbox" id="regulamin" name="regulamin" checked>
+        </div>
+
+        <div class="buttons">
+            <input type="reset" value="Resetuj">
+            <input type="submit" value="Prześlij">
+        </div>
+    </form>
+
+    <div class="output">
+        <p><strong>ANNA NOWAK</strong></p>
+        <p>Treśc Twojej sprawy: <a href="#">Kiedy mogę odebrac naprawiony sprzet?</a></p>
+    </div>
+</div>
+
+<div class="footer">
+    <div></div>
+    <div class="author">Autor strony: XXXXXXXXXXXXXXX</div>
+</div>
+
+</body>
+</html>
